@@ -1,2 +1,0 @@
-# GUERRA-CIBERNETICA
-Segunda instancia
